@@ -230,6 +230,13 @@
           <a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
         {% endif %}
       {% endif %}
+      {% if entry.thesis %}
+        {% if entry.thesis contains '://' %}
+          <a href="{{ entry.thesis }}" class="btn btn-sm z-depth-0" role="button">Thesis</a>
+        {% else %}
+          <a href="{{ entry.thesis | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Thesis</a>
+        {% endif %}
+      {% endif %}
       {% if entry.video and site.enable_video_embedding %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Video</a>
       {% elsif entry.video %}
