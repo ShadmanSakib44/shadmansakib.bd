@@ -3,13 +3,12 @@ cv:
   label: Software Engineer
   email: shadmansakib20@iut-dhaka.edu
   phone: "+880 16** *** ***"
-  # website: https://sakibshadman.com
+  website: https://shadmansakib.bd
   image: ""
   summary: >-
     Software Engineer specializing in backend development (Java, Spring Boot) for
-    enterprise-scale government systems, with research focused on automated software
-    verification and model conformance, large language models for requirements
-    engineering, and trustworthy AI.
+    enterprise-scale government systems, with research focused on AI for software
+    engineering, LLM evaluation and reliability, and trustworthy AI and LLM security.
 
   social_networks:
     - network: LinkedIn
@@ -53,20 +52,18 @@ cv:
         end_date: 2025
         highlights:
           - "CGPA: 3.26 / 4.00"
-          - "Thesis: *LLM-Based Requirements Generation from User Reviews* — designed an agentic, prompt-driven pipeline to extract structured functional requirements (user stories) from unstructured app-store reviews."
+          - "Thesis: *LLM-Based Requirements Generation from User Reviews*: designed an agentic, prompt-driven pipeline to extract structured functional requirements (user stories) from unstructured app-store reviews."
           - Evaluated machine-generated requirements against human-written baselines using semantic similarity and structural validity metrics, identifying systematic conformance gaps and failure modes.
 
     Academic Interests:
       - name: Research Interests
         icon: fa-solid fa-flask
         keywords:
-          - Automated Software Verification & Model Conformance
-          - Software Requirements Validation
-          - Agentic AI for Software Engineering
+          - AI for Software Engineering
+          - LLM Evaluation and Reliability
+          - Trustworthy AI and LLM Security
+          - LLM-Based Vulnerability Detection
           - Large Language Models in Requirements Engineering
-          - Automated Software Testing & Defect Analysis
-          - LLM Reliability and Evaluation
-          - Natural Language Processing
 
     Skills:
       - name: Programming
@@ -129,17 +126,20 @@ cv:
 
     Publications:
       - title: "From Reviews to Requirements: Can LLMs Generate Human-Like User Stories?"
-        publisher: NLP4RE'26 @ REFSQ (Accepted)
+        publisher: NLP4RE'26 @ REFSQ 2026
         date: 2026
         url: https://arxiv.org/abs/2603.28163
         summary: Proposed an automated pipeline generating structured software requirements from app-store user feedback, evaluating prompting strategies and categorising failure modes in LLM-generated requirements.
 
       - title: "From Chat to Checkup: Can Large Language Models Assist in Diabetes Prediction?"
-        publisher: IEEE Xplore (Published)
+        publisher: IEEE QPAIN 2025
         date: 2025
         url: https://ieeexplore.ieee.org/document/11171691
         summary: Benchmarked LLM-based inference against traditional ML classifiers on the Pima Indians Diabetes Dataset, analysing reliability, interpretability, and failure conditions of generative models in a safety-critical context.
 
+    Service:
+      - bullet: "Program Committee member, [NLP4RE'27](https://nlp4re.github.io/2027/), 10th Workshop on Natural Language Processing for Requirements Engineering, co-located with REFSQ 2027"
+
     Academic Activities:
-      - bullet: "**IUT Mars Rover Anirban** — Documentation Team (2022–2023): Produced technical documentation and system reports for an international university robotics competition."
+      - bullet: "**IUT Mars Rover Anirban**, Documentation Team (2022–2023): Produced technical documentation and system reports for an international university robotics competition."
       - bullet: Collaborated within a cross-disciplinary team spanning software, electronics, and mechanical sub-teams.
